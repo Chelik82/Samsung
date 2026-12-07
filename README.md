@@ -26,8 +26,14 @@ flappy-game/
 │       └── RestartScreen.java   # экран рестарта
 ├── desktop/     # ПК-сборка (LWJGL3)
 │   └── src/.../desktop/DesktopLauncher.java
+├── android/     # Android-сборка (скелет; подключается при наличии SDK)
+│   └── src/.../android/AndroidLauncher.java
 └── assets/      # ресурсы (шрифт)
 ```
+
+Модуль `android` не включён в сборку по умолчанию (в `settings.gradle`),
+чтобы не требовать Android SDK без необходимости. Для сборки APK добавьте
+`include 'android'` в `settings.gradle` и соберите в Android Studio.
 
 ## Запуск на ПК
 
